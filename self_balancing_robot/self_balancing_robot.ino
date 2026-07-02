@@ -1,4 +1,4 @@
-// 1.51 me humara khara ho gya tha 
+
 // kp=24 ki=150 kd=1.2 beta=0.8.      batteries change karne ke pahle, got 30s 
 
 // 1.51 balance angle 
