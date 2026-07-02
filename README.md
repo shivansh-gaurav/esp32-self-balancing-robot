@@ -49,7 +49,8 @@ Most first-year engineering projects are purely software-based. I wanted to chal
 ## Folder Structure
 ```text
 📦 esp32-self-balancing-robot
- ┣ 📜 self_balancing_robot.ino   # Main C++ source code containing PID and filters
+ ┣ 📂 self_balancing_robot
+ ┃ ┗ 📜 self_balancing_robot.ino # Main C++ source code containing PID and filters
  ┗ 📜 README.md                  # Project documentation
 ```
 
